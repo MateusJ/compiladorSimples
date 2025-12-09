@@ -1,0 +1,10 @@
+int main(){
+    int teste = 0;
+    int teste2 = 2;
+
+    if(teste < 2){
+        teste = teste + 1;
+    }else{
+        teste2 = teste2 - 1;
+    }
+};
